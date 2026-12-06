@@ -6,8 +6,7 @@ export const SITE = {
   email: "sooooo4645@gmail.com",
   // TODO: LinkedIn / Behance 등 실제 링크를 채우면 푸터에 자동으로 노출됩니다.
   socials: [] as { label: string; href: string }[],
-  // TODO: 이력서 파일 또는 링크 확정 필요. 비워두면 네비바의 "AVAILABLE FOR WORK"가 링크로 동작하지 않습니다.
-  resumeUrl: "",
+  resumeUrl: "/Sohee-Kim-Resume.pdf",
 }
 
 export type Project = {
